@@ -1,4 +1,14 @@
-# Interaktive Produktliste
+# Product Finder
+
+A product catalogue you can search, filter by category and sort without reloading the page. Built with plain JavaScript (ES6+), with the filtering and sorting logic kept separate from the page and covered by Jest tests.
+
+**[Open the live demo](https://annoha.github.io/lf10/)** (the interface is in German)
+
+![The product finder with search, filters and product cards](docs/screenshot.png)
+
+---
+
+## Interaktive Produktliste
 
 JavaScript-ES6+-Aufgabe aus LF10a: Produkte werden ohne Reload über DOM-Events gefiltert und sortiert.
 
